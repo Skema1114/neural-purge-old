@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#ffaa44" stroke-width="2" stroke-linecap="round">
+  <!-- Clock -->
+  <circle cx="28" cy="32" r="20"/>
+  <circle cx="28" cy="32" r="2" fill="#ffaa44"/>
+  <!-- Clock hands -->
+  <line x1="28" y1="32" x2="28" y2="18" stroke-width="2.5"/>
+  <line x1="28" y1="32" x2="38" y2="36" stroke-width="2"/>
+  <!-- Hour marks -->
+  <line x1="28" y1="14" x2="28" y2="16" stroke-opacity="0.5"/>
+  <line x1="28" y1="48" x2="28" y2="50" stroke-opacity="0.5"/>
+  <line x1="10" y1="32" x2="12" y2="32" stroke-opacity="0.5"/>
+  <line x1="44" y1="32" x2="46" y2="32" stroke-opacity="0.5"/>
+  <!-- Lightning bolt -->
+  <path d="M50 14 L44 28 L52 28 L46 42" stroke-width="2.5"/>
+  <!-- Speed particles -->
+  <circle cx="56" cy="18" r="1.5" fill="#ffaa44" fill-opacity="0.5"/>
+  <circle cx="58" cy="34" r="1" fill="#ffaa44" fill-opacity="0.4"/>
+</svg>

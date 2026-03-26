@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#ffdd44" stroke-width="2" stroke-linecap="round">
+  <rect x="8" y="10" width="48" height="44" rx="4"/>
+  <!-- Fan grill -->
+  <circle cx="32" cy="28" r="12"/>
+  <circle cx="32" cy="28" r="4" fill="#ffdd44" fill-opacity="0.2"/>
+  <line x1="24" y1="20" x2="40" y2="36" stroke-opacity="0.3"/>
+  <line x1="40" y1="20" x2="24" y2="36" stroke-opacity="0.3"/>
+  <!-- Power bolt -->
+  <path d="M30 22 L28 28 L32 28 L29 35" stroke-width="2.5"/>
+  <!-- Switch -->
+  <rect x="40" y="44" width="8" height="4" rx="1" fill="#ffdd44" fill-opacity="0.3"/>
+  <circle cx="46" cy="46" r="1.5" fill="#ffdd44"/>
+  <!-- Cables -->
+  <line x1="14" y1="48" x2="14" y2="58" stroke-width="3" stroke-opacity="0.4"/>
+  <line x1="22" y1="48" x2="22" y2="56" stroke-width="3" stroke-opacity="0.3"/>
+  <line x1="30" y1="48" x2="30" y2="57" stroke-width="3" stroke-opacity="0.35"/>
+  <!-- Rating label -->
+  <text x="16" y="44" font-size="5" fill="#ffdd44" fill-opacity="0.4" font-family="monospace">750W</text>
+</svg>

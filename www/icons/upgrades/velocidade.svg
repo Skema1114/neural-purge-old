@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#44ffdd" stroke-width="2" stroke-linecap="round">
+  <!-- Speed arrow -->
+  <path d="M14 20 L40 20 L52 32 L40 44 L14 44" stroke-width="2.5"/>
+  <!-- Speed lines -->
+  <line x1="4" y1="14" x2="22" y2="14" stroke-opacity="0.5"/>
+  <line x1="6" y1="26" x2="14" y2="26" stroke-opacity="0.3"/>
+  <line x1="4" y1="32" x2="12" y2="32" stroke-opacity="0.6"/>
+  <line x1="6" y1="38" x2="14" y2="38" stroke-opacity="0.3"/>
+  <line x1="4" y1="50" x2="22" y2="50" stroke-opacity="0.5"/>
+  <!-- Inner arrow -->
+  <path d="M24 28 L36 28 L42 32 L36 36 L24 36" fill="#44ffdd" fill-opacity="0.15"/>
+</svg>

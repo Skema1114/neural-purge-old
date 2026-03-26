@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#ffaa44" stroke-width="2" stroke-linecap="round">
+  <rect x="10" y="12" width="44" height="40" rx="4"/>
+  <rect x="16" y="18" width="32" height="10" rx="2" fill="#ffaa44" fill-opacity="0.15"/>
+  <!-- Lightning bolt -->
+  <path d="M34 24 L28 34 L34 34 L30 44" stroke-width="2.5" fill="none"/>
+  <!-- Label area -->
+  <rect x="16" y="34" width="20" height="6" rx="1" fill="#ffaa44" fill-opacity="0.1"/>
+  <!-- Connector -->
+  <line x1="20" y1="52" x2="20" y2="56"/><line x1="26" y1="52" x2="26" y2="56"/>
+  <line x1="32" y1="52" x2="32" y2="56"/><line x1="38" y1="52" x2="38" y2="56"/>
+  <line x1="44" y1="52" x2="44" y2="56"/>
+  <!-- Activity LED -->
+  <circle cx="46" cy="37" r="2" fill="#ffaa44" fill-opacity="0.6"/>
+</svg>

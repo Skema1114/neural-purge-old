@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#44ffdd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="32" cy="32" r="26"/>
+  <circle cx="32" cy="32" r="6" fill="#44ffdd" fill-opacity="0.3"/>
+  <!-- Fan blades -->
+  <path d="M32 26 Q40 20 38 12" stroke-width="2.5"/>
+  <path d="M37 34 Q44 38 50 32" stroke-width="2.5"/>
+  <path d="M34 38 Q36 46 28 50" stroke-width="2.5"/>
+  <path d="M27 34 Q20 38 14 32" stroke-width="2.5"/>
+  <path d="M30 26 Q28 18 34 14" stroke-width="2.5"/>
+  <!-- Screws -->
+  <circle cx="12" cy="12" r="2" fill="#44ffdd" fill-opacity="0.4"/>
+  <circle cx="52" cy="12" r="2" fill="#44ffdd" fill-opacity="0.4"/>
+  <circle cx="12" cy="52" r="2" fill="#44ffdd" fill-opacity="0.4"/>
+  <circle cx="52" cy="52" r="2" fill="#44ffdd" fill-opacity="0.4"/>
+</svg>

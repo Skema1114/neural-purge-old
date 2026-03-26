@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#ffd700" stroke-width="2">
+  <!-- Coin stack -->
+  <ellipse cx="32" cy="44" rx="18" ry="7" fill="#ffd700" fill-opacity="0.15"/>
+  <ellipse cx="32" cy="44" rx="18" ry="7"/>
+  <ellipse cx="32" cy="36" rx="18" ry="7" fill="#ffd700" fill-opacity="0.15"/>
+  <ellipse cx="32" cy="36" rx="18" ry="7"/>
+  <ellipse cx="32" cy="28" rx="18" ry="7" fill="#ffd700" fill-opacity="0.2"/>
+  <ellipse cx="32" cy="28" rx="18" ry="7"/>
+  <ellipse cx="32" cy="20" rx="18" ry="7" fill="#ffd700" fill-opacity="0.25"/>
+  <ellipse cx="32" cy="20" rx="18" ry="7"/>
+  <!-- Side lines -->
+  <line x1="14" y1="20" x2="14" y2="44"/><line x1="50" y1="20" x2="50" y2="44"/>
+  <!-- Dollar sign -->
+  <text x="32" y="28" text-anchor="middle" font-size="14" font-family="monospace" font-weight="bold" fill="#ffd700" stroke="none">$</text>
+  <!-- Sparkle -->
+  <path d="M52 10 L54 14 L58 14 L55 17 L56 22 L52 19 L48 22 L49 17 L46 14 L50 14Z" fill="#ffd700" fill-opacity="0.4" stroke="none"/>
+</svg>
